@@ -1,4 +1,4 @@
-# Generated on Wed Dec 16 01:25:54 2026 UTC
+# Generated on Wed Dec 16 16:11:29 2026 UTC
 /ip firewall address-list
 add list=spamhaus-drop-ips-ipv4 address=1.10.16.0/20
 add list=spamhaus-drop-ips-ipv4 address=1.19.0.0/16
@@ -175,6 +175,7 @@ add list=spamhaus-drop-ips-ipv4 address=45.121.204.0/22
 add list=spamhaus-drop-ips-ipv4 address=45.125.12.0/22
 add list=spamhaus-drop-ips-ipv4 address=45.125.32.0/22
 add list=spamhaus-drop-ips-ipv4 address=45.125.33.0/24
+add list=spamhaus-drop-ips-ipv4 address=45.125.65.0/24
 add list=spamhaus-drop-ips-ipv4 address=45.125.66.0/24
 add list=spamhaus-drop-ips-ipv4 address=45.129.187.0/24
 add list=spamhaus-drop-ips-ipv4 address=45.133.73.0/24
@@ -214,6 +215,7 @@ add list=spamhaus-drop-ips-ipv4 address=45.197.179.0/24
 add list=spamhaus-drop-ips-ipv4 address=45.198.224.0/24
 add list=spamhaus-drop-ips-ipv4 address=45.221.67.0/24
 add list=spamhaus-drop-ips-ipv4 address=45.221.116.0/22
+add list=spamhaus-drop-ips-ipv4 address=45.225.135.0/24
 add list=spamhaus-drop-ips-ipv4 address=45.230.66.0/24
 add list=spamhaus-drop-ips-ipv4 address=45.248.88.0/22
 add list=spamhaus-drop-ips-ipv4 address=46.29.26.0/24
@@ -752,6 +754,7 @@ add list=spamhaus-drop-ips-ipv4 address=138.99.36.0/22
 add list=spamhaus-drop-ips-ipv4 address=138.125.0.0/16
 add list=spamhaus-drop-ips-ipv4 address=138.219.172.0/22
 add list=spamhaus-drop-ips-ipv4 address=138.226.236.0/23
+add list=spamhaus-drop-ips-ipv4 address=138.226.239.0/24
 add list=spamhaus-drop-ips-ipv4 address=138.241.0.0/16
 add list=spamhaus-drop-ips-ipv4 address=139.183.192.0/18
 add list=spamhaus-drop-ips-ipv4 address=140.82.64.0/19
@@ -809,7 +812,6 @@ add list=spamhaus-drop-ips-ipv4 address=153.14.0.0/16
 add list=spamhaus-drop-ips-ipv4 address=153.51.160.0/22
 add list=spamhaus-drop-ips-ipv4 address=153.93.0.0/16
 add list=spamhaus-drop-ips-ipv4 address=154.23.189.0/24
-add list=spamhaus-drop-ips-ipv4 address=154.81.166.0/24
 add list=spamhaus-drop-ips-ipv4 address=154.85.48.0/21
 add list=spamhaus-drop-ips-ipv4 address=154.209.190.0/24
 add list=spamhaus-drop-ips-ipv4 address=154.211.12.0/24
@@ -827,7 +829,6 @@ add list=spamhaus-drop-ips-ipv4 address=155.233.0.0/16
 add list=spamhaus-drop-ips-ipv4 address=155.249.0.0/16
 add list=spamhaus-drop-ips-ipv4 address=156.234.43.0/24
 add list=spamhaus-drop-ips-ipv4 address=156.247.40.0/24
-add list=spamhaus-drop-ips-ipv4 address=156.247.54.0/24
 add list=spamhaus-drop-ips-ipv4 address=157.20.182.0/23
 add list=spamhaus-drop-ips-ipv4 address=157.115.0.0/16
 add list=spamhaus-drop-ips-ipv4 address=157.119.64.0/22
@@ -877,7 +878,6 @@ add list=spamhaus-drop-ips-ipv4 address=165.102.0.0/16
 add list=spamhaus-drop-ips-ipv4 address=167.31.0.0/16
 add list=spamhaus-drop-ips-ipv4 address=167.74.0.0/18
 add list=spamhaus-drop-ips-ipv4 address=167.87.0.0/16
-add list=spamhaus-drop-ips-ipv4 address=167.148.201.0/24
 add list=spamhaus-drop-ips-ipv4 address=167.158.0.0/16
 add list=spamhaus-drop-ips-ipv4 address=167.185.0.0/16
 add list=spamhaus-drop-ips-ipv4 address=167.224.48.0/21
@@ -1025,7 +1025,6 @@ add list=spamhaus-drop-ips-ipv4 address=185.215.247.0/24
 add list=spamhaus-drop-ips-ipv4 address=185.218.16.0/24
 add list=spamhaus-drop-ips-ipv4 address=185.224.2.0/24
 add list=spamhaus-drop-ips-ipv4 address=185.232.45.0/24
-add list=spamhaus-drop-ips-ipv4 address=185.235.167.0/24
 add list=spamhaus-drop-ips-ipv4 address=185.237.104.0/24
 add list=spamhaus-drop-ips-ipv4 address=185.238.176.0/22
 add list=spamhaus-drop-ips-ipv4 address=185.239.44.0/22
