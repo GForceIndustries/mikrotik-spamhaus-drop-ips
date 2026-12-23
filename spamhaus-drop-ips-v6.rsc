@@ -1,4 +1,4 @@
-# Generated on Tue Dec 22 12:52:24 2026 UTC
+# Generated on Wed Dec 23 12:32:20 2026 UTC
 /ipv6 firewall address-list
 add list=spamhaus-drop-ips-ipv6 address=2001:678:254::/48
 add list=spamhaus-drop-ips-ipv6 address=2001:678:6c0::/48
