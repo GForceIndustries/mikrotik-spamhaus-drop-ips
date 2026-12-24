@@ -1,4 +1,4 @@
-# Generated on Wed Dec 23 12:32:20 2026 UTC
+# Generated on Thu Dec 24 12:40:58 2026 UTC
 /ip firewall address-list
 add list=spamhaus-drop-ips-ipv4 address=1.10.16.0/20
 add list=spamhaus-drop-ips-ipv4 address=1.19.0.0/16
